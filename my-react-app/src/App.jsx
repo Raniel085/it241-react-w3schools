@@ -1,7 +1,7 @@
 function App() {
   return (
     <div className="App">
-      <h1>Hello Love Goodbye!</h1>
+      <h1>Hello, Vercel App!</h1>
     </div>
   );
 }
